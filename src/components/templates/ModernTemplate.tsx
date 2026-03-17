@@ -87,7 +87,7 @@ export const ModernTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#4F46E5', borderBottom: '2px solid #E5E7EB', paddingBottom: '0.5rem', marginBottom: '1rem', fontWeight: 'bold' }}>PROJECTS</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-                {data.projects.map(proj => (
+                {data.projects.map((proj: any) => (
                   <div key={proj.id} style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start', breakInside: 'avoid' }}>
                     <div style={{ flex: 1 }}>
                       <h3 style={{ fontSize: '1.1rem', fontWeight: '600', margin: '0 0 0.25rem 0' }}>{proj.title}</h3>
@@ -115,7 +115,7 @@ export const ModernTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#4F46E5', borderBottom: '2px solid #E5E7EB', paddingBottom: '0.5rem', marginBottom: '1rem', fontWeight: 'bold' }}>EXPERIENCE</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-                {data.experience.map(exp => (
+                {data.experience.map((exp: any) => (
                   <div key={exp.id} style={{ breakInside: 'avoid' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.25rem' }}>
                       <h3 style={{ fontSize: '1.1rem', fontWeight: '600', margin: 0 }}>{exp.title}</h3>
@@ -136,7 +136,7 @@ export const ModernTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#4F46E5', borderBottom: '2px solid #E5E7EB', paddingBottom: '0.5rem', marginBottom: '1rem', fontWeight: 'bold' }}>EDUCATION</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {data.education.map(edu => (
+                {data.education.map((edu: any) => (
                   <div key={edu.id}>
                     <h3 style={{ fontSize: '1rem', fontWeight: '600', margin: '0 0 0.25rem 0' }}>{edu.degree}</h3>
                     <div style={{ color: '#4F46E5', fontSize: '0.9rem', marginBottom: '0.25rem' }}>{edu.institution}</div>
@@ -151,7 +151,7 @@ export const ModernTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#4F46E5', borderBottom: '2px solid #E5E7EB', paddingBottom: '0.5rem', marginBottom: '1rem', fontWeight: 'bold' }}>SKILLS</h2>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                {data.skills.map(skill => (
+                {data.skills.map((skill: any) => (
                   <span key={skill.id} style={{ backgroundColor: '#EEF2FF', color: '#4F46E5', padding: '0.25rem 0.75rem', borderRadius: '16px', fontSize: '0.875rem' }}>
                     {skill.name}
                   </span>
@@ -164,7 +164,7 @@ export const ModernTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#4F46E5', borderBottom: '2px solid #E5E7EB', paddingBottom: '0.5rem', marginBottom: '1rem', fontWeight: 'bold' }}>CERTIFICATIONS</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {data.certifications.map(cert => (
+                {data.certifications.map((cert: any) => (
                   <div key={cert.id}>
                     <h3 style={{ fontSize: '1rem', fontWeight: '600', margin: '0 0 0.25rem 0' }}>{cert.name}</h3>
                     <div style={{ color: '#6B7280', fontSize: '0.9rem' }}>{cert.issuer}</div>

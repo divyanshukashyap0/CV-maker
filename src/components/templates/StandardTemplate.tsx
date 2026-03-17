@@ -51,7 +51,7 @@ export const StandardTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.projects.length > 0 && (
           <section style={{ marginBottom: '25px' }}>
             <h2 style={{ fontSize: '12pt', fontWeight: 'bold', textTransform: 'uppercase', marginBottom: '10px', color: '#1a1a1a', borderBottom: '1px solid #1a1a1a', paddingBottom: '4px' }}>Projects</h2>
-            {data.projects.map(proj => (
+            {data.projects.map((proj: any) => (
               <div key={proj.id} style={{ marginBottom: '20px', breakInside: 'avoid' }}>
                 <div style={{ fontWeight: 'bold', display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
                   <span>{proj.title}</span>
@@ -76,7 +76,7 @@ export const StandardTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.education.length > 0 && (
           <section style={{ marginBottom: '25px' }}>
             <h2 style={{ fontSize: '12pt', fontWeight: 'bold', textTransform: 'uppercase', marginBottom: '10px', color: '#1a1a1a', borderBottom: '1px solid #1a1a1a', paddingBottom: '4px' }}>Education</h2>
-            {data.education.map(edu => (
+            {data.education.map((edu: any) => (
               <div key={edu.id} style={{ marginBottom: '12px' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 'bold' }}>
                   <span>{edu.institution}</span>
@@ -91,7 +91,7 @@ export const StandardTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.experience.length > 0 && (
           <section style={{ marginBottom: '25px' }}>
             <h2 style={{ fontSize: '12pt', fontWeight: 'bold', textTransform: 'uppercase', marginBottom: '10px', color: '#1a1a1a', borderBottom: '1px solid #1a1a1a', paddingBottom: '4px' }}>Experience</h2>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ marginBottom: '20px', breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 'bold' }}>
                   <span>{exp.company}</span>

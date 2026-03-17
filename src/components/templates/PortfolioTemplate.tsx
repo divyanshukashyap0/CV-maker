@@ -45,7 +45,7 @@ export const PortfolioTemplate: React.FC<TemplateProps> = ({ data }) => {
       <section style={{ padding: '0.5in 0.6in' }}>
         <h2 style={{ fontSize: '1.5rem', fontWeight: '800', marginBottom: '35px', textAlign: 'center', textTransform: 'uppercase', letterSpacing: '2px', color: '#0f172a' }}>Selected Works</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '30px' }}>
-          {data.projects.map(proj => (
+          {data.projects.map((proj: any) => (
             <div key={proj.id} style={{ backgroundColor: '#fff', borderRadius: '16px', border: '1px solid #e2e8f0', overflow: 'hidden', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)', display: 'flex', flexDirection: 'column', breakInside: 'avoid' }}>
               <div style={{ height: '180px', backgroundColor: '#f1f5f9', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 {proj.link ? (
@@ -78,7 +78,7 @@ export const PortfolioTemplate: React.FC<TemplateProps> = ({ data }) => {
         <div>
           <h2 style={{ fontSize: '1.5rem', fontWeight: '800', marginBottom: '30px', borderBottom: '4px solid #f1f5f9', paddingBottom: '10px' }}>Experience</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '40px' }}>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px' }}>
                   <h3 style={{ fontSize: '1.2rem', fontWeight: '700' }}>{exp.title}</h3>
@@ -95,7 +95,7 @@ export const PortfolioTemplate: React.FC<TemplateProps> = ({ data }) => {
           <section style={{ marginBottom: '40px' }}>
             <h2 style={{ fontSize: '1.5rem', fontWeight: '800', marginBottom: '30px', borderBottom: '4px solid #f1f5f9', paddingBottom: '10px' }}>Expertise</h2>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-              {data.skills.map(skill => (
+              {data.skills.map((skill: any) => (
                 <span key={skill.id} style={{ padding: '8px 20px', backgroundColor: '#0f172a', color: 'white', borderRadius: '30px', fontSize: '0.9rem', fontWeight: '600' }}>
                   {skill.name}
                 </span>
@@ -105,7 +105,7 @@ export const PortfolioTemplate: React.FC<TemplateProps> = ({ data }) => {
 
           <section>
             <h2 style={{ fontSize: '1.5rem', fontWeight: '800', marginBottom: '30px', borderBottom: '4px solid #f1f5f9', paddingBottom: '10px' }}>Background</h2>
-            {data.education.map(edu => (
+            {data.education.map((edu: any) => (
               <div key={edu.id} style={{ marginBottom: '20px' }}>
                 <div style={{ fontWeight: '700', fontSize: '1.1rem' }}>{edu.degree}</div>
                 <div style={{ color: '#64748b', fontSize: '0.95rem' }}>{edu.institution}</div>

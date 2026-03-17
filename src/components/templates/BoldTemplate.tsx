@@ -79,7 +79,7 @@ export const BoldTemplate: React.FC<TemplateProps> = ({ data }) => {
           <section>
             <h2 style={{ fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '2px', color: primaryColor, marginBottom: '12px', fontWeight: '800' }}>Education</h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
-              {data.education.map(edu => (
+              {data.education.map((edu: any) => (
                 <div key={edu.id}>
                   <div style={{ fontWeight: '600', color: '#fff' }}>{edu.degree}</div>
                   <div style={{ fontSize: '0.85rem', color: '#94a3b8', marginTop: '4px' }}>{edu.institution}</div>
@@ -96,7 +96,7 @@ export const BoldTemplate: React.FC<TemplateProps> = ({ data }) => {
           <section>
             <h2 style={{ fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '2px', color: primaryColor, marginBottom: '12px', fontWeight: '800' }}>Skills</h2>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
-              {data.skills.map(skill => (
+              {data.skills.map((skill: any) => (
                 <span key={skill.id} style={{ padding: '4px 10px', backgroundColor: primaryColor, color: '#fff', fontSize: '0.8rem', borderRadius: '4px', fontWeight: '600' }}>
                   {skill.name}
                 </span>
@@ -149,7 +149,7 @@ export const BoldTemplate: React.FC<TemplateProps> = ({ data }) => {
               Featured Projects <div style={{ height: '2px', flex: 1, backgroundColor: '#e2e8f0' }}></div>
             </h2>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
-              {data.projects.map(proj => (
+              {data.projects.map((proj: any) => (
                 <div key={proj.id} style={{ border: '2px solid #f1f5f9', padding: '15px', borderRadius: '8px', backgroundColor: '#f8fafc', breakInside: 'avoid' }}>
                   <h3 style={{ fontSize: '1rem', fontWeight: '600', marginBottom: '6px', color: sidebarBg }}>{proj.title}</h3>
                   <p style={{ fontSize: '0.85rem', color: '#475569', marginBottom: '12px', lineHeight: '1.5', textAlign: 'justify' }}>{proj.description}</p>
@@ -172,7 +172,7 @@ export const BoldTemplate: React.FC<TemplateProps> = ({ data }) => {
               Experience <div style={{ height: '2px', flex: 1, backgroundColor: '#e2e8f0' }}></div>
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-              {data.experience.map(exp => (
+              {data.experience.map((exp: any) => (
                 <div key={exp.id} style={{ breakInside: 'avoid' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '6px' }}>
                     <h3 style={{ fontSize: '1.1rem', fontWeight: '600', margin: 0 }}>{exp.title}</h3>

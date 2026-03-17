@@ -64,7 +64,7 @@ export const ClassicTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '25px' }}>
           <h2 style={{ fontSize: '14pt', borderBottom: '1.5px solid #000', marginBottom: '10px', textTransform: 'uppercase', fontWeight: 'bold' }}>Experience</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 'bold', fontSize: '12pt' }}>
                   <span>{exp.title}</span>
@@ -83,7 +83,7 @@ export const ClassicTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '25px' }}>
           <h2 style={{ fontSize: '14pt', borderBottom: '1.5px solid #000', marginBottom: '10px', textTransform: 'uppercase', fontWeight: 'bold' }}>Selected Projects</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
-            {data.projects.map(proj => (
+            {data.projects.map((proj: any) => (
               <div key={proj.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', breakInside: 'avoid' }}>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontWeight: 'bold', fontSize: '11pt' }}>
@@ -113,7 +113,7 @@ export const ClassicTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.education.length > 0 && (
           <section>
             <h2 style={{ fontSize: '14pt', borderBottom: '1px solid #000', marginBottom: '10px', textTransform: 'uppercase' }}>Education</h2>
-            {data.education.map(edu => (
+            {data.education.map((edu: any) => (
               <div key={edu.id} style={{ marginBottom: '10px' }}>
                 <div style={{ fontWeight: 'bold' }}>{edu.institution}</div>
                 <div>{edu.degree}</div>

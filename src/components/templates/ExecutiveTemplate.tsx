@@ -1,6 +1,6 @@
 import React from 'react';
 import type { ResumeData } from '../../types';
-import { Mail, Phone, MapPin, Linkedin, Github, ExternalLink } from 'lucide-react';
+import { Github, ExternalLink, Linkedin } from 'lucide-react';
 
 interface TemplateProps {
   data: ResumeData;
@@ -68,7 +68,7 @@ export const ExecutiveTemplate: React.FC<TemplateProps> = ({ data }) => {
           {data.experience.length > 0 && (
             <section style={{ marginBottom: '35px' }}>
               <h2 style={{ fontSize: '1.2rem', fontWeight: 'bold', color: accentColor, borderBottom: `2px solid ${accentColor}`, paddingBottom: '5px', marginBottom: '15px', textTransform: 'uppercase', letterSpacing: '1px' }}>Professional Experience</h2>
-              {data.experience.map(exp => (
+              {data.experience.map((exp: any) => (
                 <div key={exp.id} style={{ marginBottom: '25px', breakInside: 'avoid' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
                     <h3 style={{ fontSize: '1.1rem', fontWeight: '600', margin: 0 }}>{exp.title}</h3>
@@ -85,7 +85,7 @@ export const ExecutiveTemplate: React.FC<TemplateProps> = ({ data }) => {
           {data.projects.length > 0 && (
             <section>
               <h2 style={{ fontSize: '1.2rem', fontWeight: 'bold', color: accentColor, borderBottom: `2px solid ${accentColor}`, paddingBottom: '5px', marginBottom: '15px', textTransform: 'uppercase', letterSpacing: '1px' }}>Strategic Initiatives</h2>
-              {data.projects.map(proj => (
+              {data.projects.map((proj: any) => (
                 <div key={proj.id} style={{ marginBottom: '20px', display: 'flex', gap: '20px', breakInside: 'avoid' }}>
                   <div style={{ flex: 1 }}>
                     <h3 style={{ fontSize: '1.05rem', fontWeight: '600', margin: '0 0 5px 0' }}>{proj.title}</h3>
@@ -155,7 +155,7 @@ export const ExecutiveTemplate: React.FC<TemplateProps> = ({ data }) => {
           {data.education.length > 0 && (
             <section style={{ marginBottom: '30px' }}>
               <h2 style={{ fontSize: '1rem', fontWeight: '600', color: accentColor, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '15px' }}>Academic Background</h2>
-              {data.education.map(edu => (
+              {data.education.map((edu: any) => (
                 <div key={edu.id} style={{ marginBottom: '15px' }}>
                   <div style={{ fontWeight: '600', fontSize: '0.95rem' }}>{edu.institution}</div>
                   <div style={{ fontSize: '0.9rem', color: '#444' }}>{edu.degree}</div>
@@ -170,7 +170,7 @@ export const ExecutiveTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section>
               <h2 style={{ fontSize: '1rem', fontWeight: '600', color: accentColor, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '15px' }}>Core Competencies</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                {data.skills.map(skill => (
+                {data.skills.map((skill: any) => (
                   <div key={skill.id} style={{ fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
                     <div style={{ width: '6px', height: '6px', backgroundColor: accentColor, borderRadius: '50%' }}></div>
                     {skill.name}

@@ -67,7 +67,7 @@ export const MinimalTemplate: React.FC<TemplateProps> = ({ data }) => {
           <section>
             <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', letterSpacing: '2px', borderBottom: '1px solid #111', paddingBottom: '0.5rem', marginBottom: '1.5rem', fontWeight: 'normal' }}>Experience</h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-              {data.experience.map(exp => (
+              {data.experience.map((exp: any) => (
                 <div key={exp.id} style={{ breakInside: 'avoid' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.25rem' }}>
                     <h3 style={{ fontSize: '1.1rem', fontWeight: 'bold', margin: 0 }}>{exp.company}</h3>
@@ -87,7 +87,7 @@ export const MinimalTemplate: React.FC<TemplateProps> = ({ data }) => {
               <section style={{ marginBottom: '2.5rem' }}>
                 <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', letterSpacing: '2px', borderBottom: '1px solid #eee', paddingBottom: '0.5rem', marginBottom: '1.5rem' }}>Education</h2>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  {data.education.map(edu => (
+                  {data.education.map((edu: any) => (
                     <div key={edu.id}>
                       <h3 style={{ fontSize: '1rem', fontWeight: 'bold', margin: '0 0 0.25rem 0' }}>{edu.degree}</h3>
                       <div style={{ color: '#444', marginBottom: '0.25rem' }}>{edu.institution}</div>
@@ -102,7 +102,7 @@ export const MinimalTemplate: React.FC<TemplateProps> = ({ data }) => {
               <section>
                 <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', letterSpacing: '2px', borderBottom: '1px solid #eee', paddingBottom: '0.5rem', marginBottom: '1.5rem' }}>Certifications</h2>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  {data.certifications.map(cert => (
+                  {data.certifications.map((cert: any) => (
                     <div key={cert.id}>
                       <h3 style={{ fontSize: '1rem', fontWeight: 'bold', margin: '0 0 0.25rem 0' }}>{cert.name}</h3>
                       <div style={{ color: '#555', fontSize: '0.9rem' }}>{cert.issuer} • {cert.date}</div>
@@ -129,7 +129,7 @@ export const MinimalTemplate: React.FC<TemplateProps> = ({ data }) => {
               <section>
                 <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', letterSpacing: '2px', borderBottom: '1px solid #111', paddingBottom: '0.5rem', marginBottom: '1.5rem', fontWeight: 'normal' }}>Projects</h2>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-                  {data.projects.map(proj => (
+                  {data.projects.map((proj: any) => (
                     <div key={proj.id} style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start', breakInside: 'avoid' }}>
                       <div style={{ flex: 1 }}>
                         <h3 style={{ fontSize: '1rem', fontWeight: 'bold', margin: '0 0 0.25rem 0' }}>{proj.title}</h3>

@@ -43,7 +43,7 @@ export const AcademicTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.education.length > 0 && (
           <section>
             <h2 style={{ fontSize: '16pt', fontWeight: 'bold', fontStyle: 'italic', borderBottom: '1.5px solid #1a1a1a', marginBottom: '15px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Education</h2>
-            {data.education.map(edu => (
+            {data.education.map((edu: any) => (
               <div key={edu.id} style={{ marginBottom: '15px', breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 'bold', fontSize: '12pt' }}>
                   <span>{edu.institution}</span>
@@ -59,7 +59,7 @@ export const AcademicTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.experience.length > 0 && (
           <section>
             <h2 style={{ fontSize: '16pt', fontWeight: 'bold', fontStyle: 'italic', borderBottom: '1.5px solid #1a1a1a', marginBottom: '15px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Professional & Research Experience</h2>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ marginBottom: '20px', breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 'bold', fontSize: '12pt' }}>
                   <span>{exp.company}</span>
@@ -76,7 +76,7 @@ export const AcademicTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.projects.length > 0 && (
           <section>
             <h2 style={{ fontSize: '16pt', fontWeight: 'bold', fontStyle: 'italic', borderBottom: '1.5px solid #1a1a1a', marginBottom: '15px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Publications & Projects</h2>
-            {data.projects.map(proj => (
+            {data.projects.map((proj: any) => (
               <div key={proj.id} style={{ marginBottom: '15px', breakInside: 'avoid' }}>
                 <div style={{ fontWeight: 'bold' }}>{proj.title}</div>
                 <p style={{ margin: '6px 0', textAlign: 'justify', lineHeight: '1.6' }}>{proj.description}</p>
@@ -110,7 +110,7 @@ export const AcademicTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.certifications && data.certifications.length > 0 && (
           <section>
             <h2 style={{ fontSize: '16pt', fontWeight: '600', fontStyle: 'italic', borderBottom: '0.5px solid #ccc', marginBottom: '15px' }}>Certifications & Honors</h2>
-            {data.certifications.map(cert => (
+            {data.certifications.map((cert: any) => (
               <div key={cert.id} style={{ marginBottom: '8px' }}>
                 <span style={{ fontWeight: '600' }}>{cert.name}</span>, {cert.issuer} ({cert.date})
               </div>

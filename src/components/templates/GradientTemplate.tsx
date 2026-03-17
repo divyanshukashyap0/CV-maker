@@ -73,7 +73,7 @@ export const GradientTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section>
               <h2 style={{ fontSize: '1.25rem', fontWeight: '800', marginBottom: '20px' }}>Career Journey</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '30px' }}>
-                {data.experience.map(exp => (
+                {data.experience.map((exp: any) => (
                   <div key={exp.id} style={{ position: 'relative', paddingLeft: '30px', borderLeft: '2px solid #e2e8f0', breakInside: 'avoid' }}>
                     <div style={{ position: 'absolute', left: '-6px', top: '0', width: '10px', height: '10px', borderRadius: '50%', background: gradient }}></div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '5px' }}>
@@ -93,7 +93,7 @@ export const GradientTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section>
               <h2 style={{ fontSize: '1.25rem', fontWeight: '800', marginBottom: '20px' }}>Portfolio</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-                {data.projects.map(proj => (
+                {data.projects.map((proj: any) => (
                   <div key={proj.id} style={{ padding: '25px', borderRadius: '20px', backgroundColor: '#fff', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)', border: '1px solid #f1f5f9', breakInside: 'avoid' }}>
                     <h3 style={{ fontSize: '1.1rem', fontWeight: '700', marginBottom: '10px' }}>{proj.title}</h3>
                     <p style={{ fontSize: '0.9rem', color: '#64748b', marginBottom: '20px', lineHeight: '1.6', textAlign: 'justify' }}>{proj.description}</p>
@@ -122,7 +122,7 @@ export const GradientTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ backgroundColor: '#fff', padding: '25px', borderRadius: '20px', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)', border: '1px solid #f1f5f9' }}>
                <h2 style={{ fontSize: '1.1rem', fontWeight: '800', marginBottom: '20px' }}>Skills</h2>
                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                 {data.skills.map(skill => (
+                 {data.skills.map((skill: any) => (
                    <span key={skill.id} style={{ padding: '6px 14px', background: '#f1f5f9', borderRadius: '10px', fontSize: '0.85rem', fontWeight: '600', color: '#475569' }}>
                      {skill.name}
                    </span>
@@ -135,7 +135,7 @@ export const GradientTemplate: React.FC<TemplateProps> = ({ data }) => {
           {data.education.length > 0 && (
             <section style={{ backgroundColor: '#fff', padding: '25px', borderRadius: '20px', boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)', border: '1px solid #f1f5f9' }}>
                <h2 style={{ fontSize: '1.1rem', fontWeight: '800', marginBottom: '20px' }}>Education</h2>
-               {data.education.map(edu => (
+               {data.education.map((edu: any) => (
                  <div key={edu.id} style={{ marginBottom: '15px' }}>
                    <div style={{ fontWeight: '701', fontSize: '0.95rem' }}>{edu.degree}</div>
                    <div style={{ fontSize: '0.9rem', color: '#64748b' }}>{edu.institution}</div>

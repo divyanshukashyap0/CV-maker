@@ -79,7 +79,7 @@ export const ElegantTemplate: React.FC<TemplateProps> = ({ data }) => {
           {data.experience.length > 0 && (
             <section>
               <h2 style={{ fontSize: '1.4rem', fontWeight: '400', borderBottom: '1px solid #dcdde1', paddingBottom: '8px', marginBottom: '25px', textTransform: 'uppercase', letterSpacing: '2px', textAlign: 'center' }}>Professional Experience</h2>
-              {data.experience.map(exp => (
+              {data.experience.map((exp: any) => (
                 <div key={exp.id} style={{ marginBottom: '30px', textAlign: 'center', breakInside: 'avoid' }}>
                   <h3 style={{ fontSize: '1.15rem', fontWeight: '600', margin: '0 0 6px 0' }}>{exp.title}</h3>
                   <div style={{ color: '#7f8c8d', fontSize: '0.9rem', marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '1px', fontWeight: '500' }}>{exp.company} | {exp.startDate} – {exp.endDate}</div>
@@ -93,7 +93,7 @@ export const ElegantTemplate: React.FC<TemplateProps> = ({ data }) => {
           {data.education.length > 0 && (
             <section>
               <h2 style={{ fontSize: '1.4rem', fontWeight: '400', borderBottom: '1px solid #dcdde1', paddingBottom: '8px', marginBottom: '20px', textTransform: 'uppercase', letterSpacing: '2px', textAlign: 'center' }}>Education</h2>
-              {data.education.map(edu => (
+              {data.education.map((edu: any) => (
                 <div key={edu.id} style={{ marginBottom: '15px', textAlign: 'center' }}>
                   <h3 style={{ fontSize: '1.05rem', fontWeight: '600', margin: '0 0 2px 0' }}>{edu.institution}</h3>
                   <div style={{ color: '#34495e' }}>{edu.degree}</div>
@@ -108,7 +108,7 @@ export const ElegantTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section>
               <h2 style={{ fontSize: '1.4rem', fontWeight: '400', borderBottom: '1px solid #dcdde1', paddingBottom: '8px', marginBottom: '25px', textTransform: 'uppercase', letterSpacing: '2px', textAlign: 'center' }}>Selected Work</h2>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '30px' }}>
-                {data.projects.map(proj => (
+                {data.projects.map((proj: any) => (
                   <div key={proj.id} style={{ textAlign: 'center', padding: '20px', border: '1px solid #f1f2f6', backgroundColor: '#fff', breakInside: 'avoid' }}>
                     <h3 style={{ fontSize: '1.05rem', fontWeight: '600', margin: '0 0 10px 0' }}>{proj.title}</h3>
                     <p style={{ fontSize: '0.9rem', color: '#2c3e50', marginBottom: '15px', textAlign: 'justify' }}>{proj.description}</p>

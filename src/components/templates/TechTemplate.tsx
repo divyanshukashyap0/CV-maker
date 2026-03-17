@@ -56,7 +56,7 @@ export const TechTemplate: React.FC<TemplateProps> = ({ data }) => {
           <section style={{ marginBottom: '30px' }}>
             <div style={{ color: '#fff', fontWeight: 'bold', marginBottom: '12px' }}><Cpu size={16} /> cat tech_stack.json</div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
-              {data.skills.map(skill => (
+              {data.skills.map((skill: any) => (
                 <span key={skill.id} style={{ border: '1px solid #00ff41', padding: '4px 10px', fontSize: '0.85rem' }}>
                   {skill.name}
                 </span>
@@ -70,7 +70,7 @@ export const TechTemplate: React.FC<TemplateProps> = ({ data }) => {
           <section style={{ marginBottom: '30px' }}>
             <div style={{ color: '#fff', fontWeight: 'bold', marginBottom: '12px' }}><Code size={16} /> ls repos/</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-              {data.projects.map(proj => (
+              {data.projects.map((proj: any) => (
                 <div key={proj.id} style={{ borderLeft: '2px solid #00ff41', paddingLeft: '20px', breakInside: 'avoid' }}>
                   <div style={{ fontWeight: 'bold', color: '#00cc33', marginBottom: '8px' }}>
                     {proj.title} {proj.link && <span style={{ fontWeight: 'normal' }}>-- <a href={proj.link} style={{ color: '#00ff41', textDecoration: 'none', borderBottom: '1px solid #00ff41' }}>REPO_LINK</a></span>}
@@ -96,7 +96,7 @@ export const TechTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.experience.length > 0 && (
           <section style={{ marginBottom: '30px' }}>
             <div style={{ color: '#fff', fontWeight: 'bold', marginBottom: '12px' }}><Code size={16} /> history | grep experience</div>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ marginBottom: '20px', breakInside: 'avoid' }}>
                 <div style={{ color: '#00cc33', fontWeight: 'bold', fontSize: '1.1rem' }}>{exp.title} @ {exp.company}</div>
                 <div style={{ fontSize: '0.85rem', opacity: 0.8, marginBottom: '8px' }}>[{exp.startDate} - {exp.endDate}]</div>
@@ -110,7 +110,7 @@ export const TechTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.education.length > 0 && (
           <section style={{ marginBottom: '25px' }}>
             <div style={{ color: '#fff', fontWeight: 'bold', marginBottom: '10px' }}><Code size={16} /> cat education_log.txt</div>
-            {data.education.map(edu => (
+            {data.education.map((edu: any) => (
               <div key={edu.id} style={{ marginBottom: '10px' }}>
                 <div style={{ color: '#00cc33' }}>{edu.degree} - {edu.institution}</div>
                 <div style={{ fontSize: '0.8rem' }}>Period: {edu.startDate} to {edu.endDate}</div>

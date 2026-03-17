@@ -1,0 +1,3 @@
+﻿src/components/templates/ExecutiveTemplate.tsx(3,10): error TS6133: 'Mail' is declared but its value is never read.
+src/components/templates/ExecutiveTemplate.tsx(3,16): error TS6133: 'Phone' is declared but its value is never read.
+src/components/templates/ExecutiveTemplate.tsx(3,23): error TS6133: 'MapPin' is declared but its value is never read.

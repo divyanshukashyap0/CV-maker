@@ -94,7 +94,7 @@ export const CreativeTemplate: React.FC<TemplateProps> = ({ data }) => {
               <div style={{ marginBottom: '3rem' }}>
                 <h2 style={{ fontSize: '1.1rem', color: '#38bdf8', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '1.5rem', borderBottom: '2px solid #334155', paddingBottom: '0.5rem' }}>Skills</h2>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                  {data.skills.map(skill => (
+                  {data.skills.map((skill: any) => (
                     <div key={skill.id} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                       <div style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#38bdf8' }}></div>
                       <span style={{ color: '#cbd5e1', fontSize: '0.9rem' }}>{skill.name}</span>
@@ -109,7 +109,7 @@ export const CreativeTemplate: React.FC<TemplateProps> = ({ data }) => {
               <div>
                 <h2 style={{ fontSize: '1.1rem', color: '#38bdf8', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '1.5rem', borderBottom: '2px solid #334155', paddingBottom: '0.5rem' }}>Education</h2>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-                  {data.education.map(edu => (
+                  {data.education.map((edu: any) => (
                     <div key={edu.id}>
                       <h3 style={{ fontSize: '0.95rem', fontWeight: 'bold', margin: '0 0 0.25rem 0', color: '#f8fafc' }}>{edu.degree}</h3>
                       <div style={{ color: '#94a3b8', fontSize: '0.85rem', marginBottom: '0.25rem' }}>{edu.institution}</div>
@@ -142,7 +142,7 @@ export const CreativeTemplate: React.FC<TemplateProps> = ({ data }) => {
                   Projects
                 </h2>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
-                  {data.projects.map(proj => (
+                  {data.projects.map((proj: any) => (
                     <div key={proj.id} style={{ backgroundColor: '#1e293b', padding: '1.5rem', borderRadius: '8px', border: '1px solid #334155', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', breakInside: 'avoid' }}>
                       <div>
                         <h3 style={{ fontSize: '1.1rem', fontWeight: 'bold', margin: '0 0 0.5rem 0', color: '#f8fafc' }}>{proj.title}</h3>
@@ -173,7 +173,7 @@ export const CreativeTemplate: React.FC<TemplateProps> = ({ data }) => {
                   Experience
                 </h2>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
-                  {data.experience.map(exp => (
+                  {data.experience.map((exp: any) => (
                     <div key={exp.id} style={{ position: 'relative', paddingLeft: '1.5rem', borderLeft: '2px solid #334155', breakInside: 'avoid' }}>
                       <div style={{ position: 'absolute', width: '12px', height: '12px', borderRadius: '50%', backgroundColor: '#38bdf8', left: '-7px', top: '5px' }}></div>
                       <h3 style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '0 0 0.25rem 0', color: '#f8fafc' }}>{exp.title}</h3>
@@ -195,7 +195,7 @@ export const CreativeTemplate: React.FC<TemplateProps> = ({ data }) => {
                   Certifications
                 </h2>
                 <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                  {data.certifications.map(cert => (
+                  {data.certifications.map((cert: any) => (
                     <div key={cert.id} style={{ backgroundColor: '#1e293b', padding: '0.75rem 1.25rem', borderRadius: '4px', border: '1px solid #334155' }}>
                       <h3 style={{ fontSize: '0.95rem', fontWeight: 'bold', margin: '0 0 0.25rem 0', color: '#f8fafc' }}>{cert.name}</h3>
                       <div style={{ color: '#94a3b8', fontSize: '0.85rem' }}>{cert.issuer} <span style={{ color: '#64748b' }}>({cert.date})</span></div>

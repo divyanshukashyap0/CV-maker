@@ -53,7 +53,7 @@ export const CompactTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '12px' }}>
           <div style={{ borderBottom: '1px solid #e5e7eb', marginBottom: '4px', fontWeight: 'bold', textTransform: 'uppercase', fontSize: '8pt' }}>Core Competencies</div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'x-small' }}>
-            {data.skills.map((skill, i) => (
+            {data.skills.map((skill: any, i: number) => (
               <span key={skill.id}>{skill.name}{i < data.skills.length - 1 ? ' • ' : ''}</span>
             ))}
           </div>
@@ -65,7 +65,7 @@ export const CompactTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '15px' }}>
           <div style={{ borderBottom: '1.5px solid #111827', marginBottom: '8px', fontWeight: 'bold', textTransform: 'uppercase', fontSize: '8.5pt', letterSpacing: '0.5px' }}>Professional Experience</div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: '700' }}>
                   <span>{exp.title} | {exp.company}</span>
@@ -83,7 +83,7 @@ export const CompactTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '15px' }}>
           <div style={{ borderBottom: '1.5px solid #111827', marginBottom: '8px', fontWeight: 'bold', textTransform: 'uppercase', fontSize: '8.5pt', letterSpacing: '0.5px' }}>Technical Projects</div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            {data.projects.map(proj => (
+            {data.projects.map((proj: any) => (
               <div key={proj.id} style={{ display: 'flex', gap: '10px', breakInside: 'avoid' }}>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontWeight: '700' }}>{proj.title} {proj.link && <a href={proj.link} style={{ fontWeight: 'normal', color: '#4b5563', fontSize: '8pt', marginLeft: '8px', textDecoration: 'none', borderBottom: '1px solid #4b5563' }}>View Project</a>}</div>
@@ -110,7 +110,7 @@ export const CompactTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.education.length > 0 && (
           <section>
             <div style={{ borderBottom: '1px solid #e5e7eb', marginBottom: '4px', fontWeight: 'bold', textTransform: 'uppercase', fontSize: '8pt' }}>Education</div>
-            {data.education.map(edu => (
+            {data.education.map((edu: any) => (
               <div key={edu.id} style={{ marginBottom: '4px' }}>
                 <div style={{ fontWeight: '700' }}>{edu.degree}</div>
                 <div>{edu.institution} | {edu.startDate} – {edu.endDate}</div>
@@ -121,7 +121,7 @@ export const CompactTemplate: React.FC<TemplateProps> = ({ data }) => {
         {data.certifications && data.certifications.length > 0 && (
           <section>
             <div style={{ borderBottom: '1px solid #e5e7eb', marginBottom: '4px', fontWeight: 'bold', textTransform: 'uppercase', fontSize: '8pt' }}>Certifications</div>
-            {data.certifications.map(cert => (
+            {data.certifications.map((cert: any) => (
               <div key={cert.id} style={{ marginBottom: '2px' }}>
                 <strong>{cert.name}</strong> – {cert.issuer} ({cert.date})
               </div>

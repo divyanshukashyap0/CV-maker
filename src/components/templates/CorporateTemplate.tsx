@@ -68,7 +68,7 @@ export const CorporateTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '2.5rem' }}>
           <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', color: '#1a252f', borderBottom: '1.5px solid #2c3e50', paddingBottom: '0.25rem', marginBottom: '1rem', letterSpacing: '1px', fontWeight: 'bold' }}>Notable Projects</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-            {data.projects.map(proj => (
+            {data.projects.map((proj: any) => (
               <div key={proj.id} style={{ display: 'flex', gap: '1.5rem', alignItems: 'flex-start', breakInside: 'avoid' }}>
                 <div style={{ flex: 1 }}>
                   <h3 style={{ fontSize: '1.1rem', fontWeight: 'bold', margin: '0 0 0.25rem 0', color: '#1a252f' }}>{proj.title}</h3>
@@ -98,7 +98,7 @@ export const CorporateTemplate: React.FC<TemplateProps> = ({ data }) => {
         <section style={{ marginBottom: '2.5rem' }}>
           <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', color: '#1a252f', borderBottom: '1.5px solid #2c3e50', paddingBottom: '0.25rem', marginBottom: '1rem', letterSpacing: '1px', fontWeight: 'bold' }}>Professional Experience</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-            {data.experience.map(exp => (
+            {data.experience.map((exp: any) => (
               <div key={exp.id} style={{ breakInside: 'avoid' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.25rem' }}>
                   <h3 style={{ fontSize: '1.1rem', fontWeight: 'bold', margin: 0, color: '#1a252f' }}>{exp.title}</h3>
@@ -119,7 +119,7 @@ export const CorporateTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', color: '#1a252f', borderBottom: '1px solid #bdc3c7', paddingBottom: '0.25rem', marginBottom: '1rem', letterSpacing: '1px' }}>Education</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {data.education.map(edu => (
+                {data.education.map((edu: any) => (
                   <div key={edu.id}>
                     <h3 style={{ fontSize: '1rem', fontWeight: 'bold', margin: '0 0 0.25rem 0' }}>{edu.degree}</h3>
                     <div style={{ marginBottom: '0.25rem', fontSize: '0.95rem' }}>{edu.institution}</div>
@@ -134,7 +134,7 @@ export const CorporateTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section>
               <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', color: '#1a252f', borderBottom: '1px solid #bdc3c7', paddingBottom: '0.25rem', marginBottom: '1rem', letterSpacing: '1px' }}>Certifications</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                {data.certifications.map(cert => (
+                {data.certifications.map((cert: any) => (
                   <div key={cert.id} style={{ fontSize: '0.95rem' }}>
                     <strong>{cert.name}</strong>, {cert.issuer} ({cert.date})
                   </div>
@@ -149,7 +149,7 @@ export const CorporateTemplate: React.FC<TemplateProps> = ({ data }) => {
             <section>
               <h2 style={{ fontSize: '1.2rem', textTransform: 'uppercase', color: '#1a252f', borderBottom: '1px solid #bdc3c7', paddingBottom: '0.25rem', marginBottom: '1rem', letterSpacing: '1px' }}>Core Competencies</h2>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.95rem' }}>
-                {data.skills.map((skill, idx) => (
+                {data.skills.map((skill: any, idx: number) => (
                   <span key={skill.id}>
                     {skill.name}{idx < data.skills.length - 1 ? ' • ' : ''}
                   </span>
